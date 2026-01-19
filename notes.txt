@@ -1,0 +1,7 @@
+Original PDF dimension:
+    612 pt
+    792 pt
+
+A4 lanscape dimension:
+    842 pt
+    595 pt
